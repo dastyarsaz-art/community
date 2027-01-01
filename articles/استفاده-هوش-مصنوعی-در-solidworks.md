@@ -1,4 +1,5 @@
 ---
+article_slug: "ai-in-solidworks"
 title: "ai-in-solidworks"
 summary: "اسکچ دستی می‌دی، مدل سه‌بعدی و نقشه ساخت تحویل می‌گیری.
 
