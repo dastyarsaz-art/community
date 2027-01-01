@@ -2,9 +2,9 @@
 
 **I am an Assistant Builder.**
 
-**Official website: [dastyarsaz.ir](https://dastyarsaz.ir/)**
+**Official website: [dastyarsaz.com](https://dastyarsaz.com/)**
 
-The contents of this repository, including assistants, skills, shared knowledge, tools, project introductions, articles, tutorials and news, are intended for publication on the [Dastyarsaz website](https://dastyarsaz.ir/) following review and publication approval. Reviewed content is published through the site deployment workflow.
+The contents of this repository, including assistants, skills, shared knowledge, tools, project introductions, articles, tutorials and news, are intended for publication on the [Dastyarsaz website](https://dastyarsaz.com/) following review and publication approval. Reviewed content is published through the site deployment workflow.
 
 [X](https://x.com/dastyarsaz) · [Instagram](https://www.instagram.com/dastyarsaz/) · [Telegram](https://t.me/dastyar_saz) · [YouTube](https://www.youtube.com/@dastyarsaz) · [Aparat](https://www.aparat.com/dastyarsaz) · [LinkedIn](https://www.linkedin.com/company/dastyarsaz/) · [GitHub](https://github.com/dastyarsaz)
 

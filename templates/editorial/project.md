@@ -9,7 +9,7 @@ owner_login: "owner"
 owner_id: 67890
 registered_by_login: "owner"
 registered_by_id: 67890
-slug: "owner__example"
+slug: "owner-example"
 tags: []
 related_projects: []
 ---
