@@ -3,16 +3,11 @@ title: "مهارت Persian Writing؛ نگارش حرفه‌ای فارسی"
 summary: "مجموعه‌ای از دستورالعمل‌ها، منابع و ابزارها برای بهبود متن و اسناد راست‌چین فارسی."
 published: "2026-12-27"
 category: "مهارت عامل"
-kind: "skill"
+kind: "introduction"
 tags: ["فارسی", "مهارت عامل", "RTL"]
-developer: "ali2000hos"
-license: MIT
 related: ["nimruz", "skill-tool-agent"]
 featured: true
 sources: [{"label": "مخزن Persian Writing (سازنده: ali2000hos و مشارکت‌کنندگان)", "url": "https://github.com/ali2000hos/persian-writing"}, {"label": "فایل مهارت", "url": "https://github.com/ali2000hos/persian-writing/blob/main/SKILL.md"}, {"label": "مجوز", "url": "https://github.com/ali2000hos/persian-writing/blob/main/LICENSE"}]
-repository: "https://github.com/ali2000hos/persian-writing"
-review: "documentation-reviewed"
-testing: "untested"
 ---
 
 این پروژه یک مهارت قابل استفاده مجدد برای عامل‌های هوش مصنوعی است، نه یک چت‌بات مستقل. هدف آن کمک به نگارش طبیعی فارسی، تشخیص لحن، رعایت نیم‌فاصله، ویرایش و تهیه اسناد فارسی است.

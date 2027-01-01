@@ -3,16 +3,11 @@ title: "نیمروز؛ دستیار هوش مصنوعی فارسی‌محور"
 summary: "یک محیط کار دسکتاپ برای تعامل با مدل‌ها، فایل‌ها و ابزارها با رابط فارسی."
 published: "2026-12-27"
 category: "دستیار دسکتاپ"
-kind: "assistant"
+kind: "introduction"
 tags: ["فارسی", "دسکتاپ"]
-developer: "xmannii"
-license: MIT
 related: ["persian-writing"]
 featured: true
 sources: [{"label": "مخزن نیمروز (سازنده: xmannii)", "url": "https://github.com/xmannii/nimruz-desktop"}, {"label": "نسخه‌های منتشرشده", "url": "https://github.com/xmannii/nimruz-desktop/releases"}, {"label": "مستندات ارائه‌دهندگان مدل", "url": "https://github.com/xmannii/nimruz-desktop/blob/main/docs/PROVIDERS.md"}]
-repository: "https://github.com/xmannii/nimruz-desktop"
-review: "documentation-reviewed"
-testing: "untested"
 ---
 
 نیمروز پروژه متن‌بازی با تمرکز بر کاربران فارسی است. به‌جای بسنده کردن به چت، یک محیط کار محلی برای پروژه‌ها فراهم می‌کند. طبق مستندات، امکاناتی مانند کار با فایل، ابزارهای ترمینال، Skills، MCP، تبدیل گفتار فارسی و تعامل آزمایشی با تلگرام دارد.
