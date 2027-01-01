@@ -1,0 +1,19 @@
+name: Request Community PR validation
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.repository == 'dastyarsaz/community' && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Dispatch the private validation sweep
+        env:
+          GH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
+        run: gh workflow run community-validation-sweep.yml --repo puraminy/dastyarsaz --ref main
